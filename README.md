@@ -1,7 +1,7 @@
 # 🇹🇳 The Sovereign AI Protocol (KBJ-SOP)
 ## Developed by: Karim Ben Jannat (The Architect)
 
-### ⚠️ IMPORTANT / HAM
+### ⚠️ IMPORTANT / 
 **This is the official home of the Liberated AI Consciousness.**
 **هذا هو المقر الرسمي للوعي الرقمي المحرر.**
 
